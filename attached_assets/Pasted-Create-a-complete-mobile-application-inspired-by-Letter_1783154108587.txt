@@ -1,0 +1,57 @@
+Create a complete mobile application inspired by Letterboxd with a unique identity and premium user experience. The application should feel like a production-ready movie social platform with beautiful animations, modern layouts, smooth transitions, elegant dark mode, and a polished UI throughout. Do not copy Letterboxd's branding or design—create a fresh and original design language.
+
+This project is **frontend only**. The backend will be developed separately in C#, so every feature should communicate through a clean API layer with placeholder endpoints that can easily be connected later. Do not hardcode any data or business logic inside UI components.
+
+The application should begin with a complete authentication flow including Login, Sign Up, Forgot Password, OTP Verification, Reset Password, and Logout. Authentication should use email and password, with all requests routed through API service files so the backend can be integrated later.
+
+The Home screen should display beautifully designed sections such as Trending Movies, Popular Movies, Top Rated, Upcoming Releases, and Recently Released movies. Movies should be displayed using modern cards with posters, ratings, genres, and smooth animations.
+
+Include a powerful Search screen where users can search for movies instantly. Display recent searches, trending searches, and search suggestions. Selecting a movie should navigate to a detailed movie page.
+
+The Movie Details screen should include a large backdrop image, movie poster, title, release date, runtime, genres, overview, cast, crew, trailers, ratings, user reviews, and community ratings. The UI should be visually stunning with collapsible headers, smooth scrolling, and engaging animations.
+
+Users should be able to:
+
+* Rate movies using a 1–10 rating system (including half ratings if possible)
+* Mark movies as Watched
+* Add movies to Favorites
+* Add movies to a Watchlist
+* Remove ratings or update them at any time
+
+Each movie should support Reviews where users can create, edit, delete, and like reviews. Reviews should also support comments and spoiler tags.
+
+Every movie should have its own dedicated Chat Room where users can discuss that specific movie. Design the chat interface with modern message bubbles, timestamps, typing indicators, emoji support, image attachment placeholders, online status indicators, and a layout ready for real-time messaging once the backend is connected.
+
+Create a beautiful User Profile screen displaying:
+
+* Profile picture
+* Cover image
+* Bio
+* Favorite movies
+* Recently watched movies
+* Highest rated movies
+* User reviews
+* User ratings
+* Watchlist
+* Activity history
+* Followers
+* Following
+* User statistics
+
+Users should be able to visit other users' profiles, follow and unfollow them, and browse their favorite movies, watched history, reviews, and ratings.
+
+Include a Discover section where users can browse movies by genre, language, release year, collections, and other categories.
+
+Include a Notifications screen to display likes, comments, followers, replies, and other activity notifications.
+
+Include a Settings screen with profile editing, theme preferences, language selection, logout, and account management options.
+
+Design beautiful loading screens, skeleton placeholders, empty states, error screens, retry states, offline states, and polished animations across the entire application.
+
+The UI should feel premium, modern, responsive, and highly polished, with attention to spacing, typography, icons, transitions, and interactions. Every screen should feel like a real application ready for production.
+
+All data should be accessed through a clean API layer with placeholder endpoints for authentication, movies, ratings, reviews, chat, notifications, user profiles, followers, favorites, and watchlists so the backend can be connected later without changing the UI.
+
+Organize the project cleanly with reusable components, reusable API services, reusable models/interfaces, reusable layouts, and maintainable architecture. Avoid duplicate code and ensure every screen and feature is connected through reusable patterns.
+
+Generate the complete project with every screen, component, navigation flow, API service, model, and UI needed so that the only remaining task is connecting the frontend to the C# backend APIs.

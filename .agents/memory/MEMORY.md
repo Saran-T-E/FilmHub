@@ -1,0 +1,3 @@
+- [Tailwind v4 Vite setup](tailwind-v4-vite.md) — must use @tailwindcss/vite plugin + @theme inline in CSS; never use tailwindcss directly as PostCSS plugin
+- [TypeScript interface imports in Vite](ts-interface-imports.md) — all model interface imports must use `import type` or Vite native ESM throws runtime errors
+- [CineVerse mock auth](cineverse-mock-auth.md) — auth.service.ts uses mock data only; no real API calls; login accepts any credentials
